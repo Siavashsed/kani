@@ -523,5 +523,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Erbil Business Hotels Ranked by Where Your Meetings Actually Are",
+    "slug": "erbil-business-hotels-by-meeting-location",
+    "meta_description": "Which Erbil hotel suits a business trip? Pick by meeting location and traffic, then by Wi-Fi, power and airport pickup. A local guide's shortlist.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Rebin Salar",
+    "image": "https://images.pexels.com/photos/7750095/pexels-photo-7750095.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whc.unesco.org",
+      "travel.state.gov",
+      "krib.gov.krd"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The February 2022 Court Ruling That Put Kurdistan's Oil Deals on Trial",
+    "slug": "kurdistan-oil-law-court-ruling-2022",
+    "meta_description": "On 15 February 2022 Iraq's Federal Supreme Court ruled against Kurdistan's oil law. Here's the reaction in Erbil and what it means for local business.",
+    "date": "July 29, 2022",
+    "date_iso": "2022-07-29",
+    "author": "Dilan Brahim",
+    "image": "https://images.pexels.com/photos/37304323/pexels-photo-37304323.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "eia.gov",
+      "iraqfsc.iq"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
