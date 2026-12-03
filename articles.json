@@ -560,5 +560,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Eat Your Way Through Kurdistan: Seven Dishes Worth the Flight",
+    "slug": "traditional-kurdish-dishes-visitors-try",
+    "meta_description": "The traditional Kurdish dishes every visitor should try, from Erbil dolma to Slemani kubba, with where to eat them and what to skip.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Dilan Brahim",
+    "image": "https://images.pexels.com/photos/4768983/pexels-photo-4768983.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whc.unesco.org",
+      "hsph.harvard.edu",
+      "gov.krd"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
