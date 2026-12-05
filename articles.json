@@ -595,5 +595,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Dohuk Is Better as a Base Camp Than a Destination",
+    "slug": "dohuk-weekend-guide-mountain-roads",
+    "meta_description": "A local weekend guide to Dohuk and the mountain roads beyond it: where to sleep, when to drive to Amedi and Lalish, and what to skip.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Dilan Brahim",
+    "image": "https://images.pexels.com/photos/1621270/pexels-photo-1621270.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "krso.gov.krd",
+      "en.wikipedia.org",
+      "whc.unesco.org"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
