@@ -649,5 +649,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Kurdistan's Energy Sector Runs on Oil, Gas and Neighbourhood Generators",
+    "slug": "kurdistan-energy-sector-beginners-guide",
+    "meta_description": "A beginner's guide to Kurdistan's energy sector: how oil, Khor Mor gas and rooftop solar fit together, and why your power bill is still two bills.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Dilan Brahim",
+    "image": "https://images.pexels.com/photos/6961085/pexels-photo-6961085.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "eia.gov",
+      "reuters.com",
+      "iea.org"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
