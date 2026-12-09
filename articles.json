@@ -667,5 +667,39 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Slemani Is Quietly Becoming Kurdistan's Real Coffee Capital",
+    "slug": "kurdish-coffee-culture-slemani-roasters",
+    "meta_description": "Slemani's roasters and specialty cafes are changing how Kurdistan drinks coffee. Here's what's real, what's hype, and where to start tasting.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Karwan Aziz",
+    "image": "https://images.pexels.com/photos/4264047/pexels-photo-4264047.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "ico.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Pope Francis Spent One Day in Erbil and Local Business Noticed",
+    "slug": "pope-francis-erbil-visit-business-2021",
+    "meta_description": "Pope Francis visited Erbil on 7 March 2021. Here is what the visit did for hotels, security spending and Kurdistan's image, and what it didn't fix.",
+    "date": "December 11, 2021",
+    "date_iso": "2021-12-11",
+    "author": "Hero Ahmad",
+    "image": "https://images.pexels.com/photos/18409715/pexels-photo-18409715.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "vaticannews.va",
+      "cbi.iq"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
