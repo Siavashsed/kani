@@ -718,5 +718,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Erbil's Old Bazaars Still Beat the Malls for Spices and Gold",
+    "slug": "erbil-bazaars-spices-gold-textiles-handicrafts",
+    "meta_description": "A local guide to Erbil's bazaars: where to buy spices, 21k gold, textiles and handmade Kurdish crafts, what to pay and how to haggle.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Dilan Brahim",
+    "image": "https://images.pexels.com/photos/40082921/pexels-photo-40082921.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whc.unesco.org",
+      "gold.org"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
