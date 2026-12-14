@@ -752,5 +752,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Kurdistan's Farmers Grow Plenty, but Export Cold Chains Are Missing",
+    "slug": "kurdistan-agriculture-food-export-cold-chain",
+    "meta_description": "Kurdistan grows wheat, tomatoes and fruit well. The weak link in agriculture and food export is cold storage, grading and paperwork, not the soil.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Lana Mahmud",
+    "image": "https://images.pexels.com/photos/4894613/pexels-photo-4894613.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "worldbank.org",
+      "fao.org",
+      "fas.usda.gov"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
