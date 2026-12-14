@@ -735,5 +735,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Kurdistan's Wheat Is Cheap, So Why Is Farm Dinner So Pricey?",
+    "slug": "kurdistan-wheat-to-farm-to-table",
+    "meta_description": "Kurdistan grows wheat on a huge scale, yet farm-to-table is still rare. Here's what's holding back local food production, and where Erbil's diners can look.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Hero Ahmad",
+    "image": "https://images.pexels.com/photos/14502036/pexels-photo-14502036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fao.org",
+      "worldbank.org"
+    ],
+    "posted_iso": "2026-12-13",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
