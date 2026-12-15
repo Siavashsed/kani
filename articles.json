@@ -770,5 +770,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Erbil Shopping Guide: Skip the Mall Tourists Pick, Buy Where Locals Do",
+    "slug": "erbil-shopping-guide-malls-markets",
+    "meta_description": "An Erbil shopping guide to malls, the Qaysari bazaar and neighbourhood streets, with where locals buy gold, groceries, clothes and electronics.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Dilan Brahim",
+    "image": "https://images.pexels.com/photos/11720062/pexels-photo-11720062.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "whc.unesco.org",
+      "cbi.iq"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
