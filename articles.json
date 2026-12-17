@@ -788,5 +788,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Expats in Kurdistan Nail the Visa, Then Lose Months to Paperwork",
+    "slug": "working-in-kurdistan-expatriate-guide",
+    "meta_description": "Working in Kurdistan as an expatriate means more than a visa. Residency, jobs, rent and daily life in Erbil and Slemani, from someone who has done it.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Hero Ahmad",
+    "image": "https://images.pexels.com/photos/34010204/pexels-photo-34010204.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "gov.uk",
+      "cbi.iq"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The Dollar Dried Up in Erbil, and Everyone Felt It",
+    "slug": "erbil-dollar-shortage-2022-retrospective",
+    "meta_description": "Late 2022 made dollars harder to get in Erbil and Slemani. Here's what drove the gap, who paid for it, and what small businesses can do now.",
+    "date": "August 10, 2022",
+    "date_iso": "2022-08-10",
+    "author": "Karwan Aziz",
+    "image": "https://images.pexels.com/photos/12960362/pexels-photo-12960362.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "cbi.iq",
+      "imf.org"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
