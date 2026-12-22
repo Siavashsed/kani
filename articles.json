@@ -842,5 +842,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Erbil's Best New Restaurant Hasn't Earned It Yet. Wait 90 Days",
+    "slug": "best-new-restaurants-erbil",
+    "meta_description": "How to pick the best new restaurants in Erbil this year: where to look, what to order, and why opening week tells you very little.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Rebin Salar",
+    "image": "https://images.pexels.com/photos/18320911/pexels-photo-18320911.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "doi.org",
+      "whc.unesco.org",
+      "hbs.edu"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
