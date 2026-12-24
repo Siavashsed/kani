@@ -860,5 +860,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Sign the Shop Lease Last When Starting a Kurdistan Business",
+    "slug": "kurdistan-company-registration-before-lease",
+    "meta_description": "How to start a business in the Kurdistan Region: company registration, tax, local licences and the order that saves you rent.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Lana Mahmud",
+    "image": "https://images.pexels.com/photos/36729739/pexels-photo-36729739.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "gov.krd",
+      "archive.doingbusiness.org",
+      "taxsummaries.pwc.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Rockets at Khor Mor Put Erbil's Electricity on the Line",
+    "slug": "khor-mor-attacks-kurdistan-power-2022",
+    "meta_description": "June 2022 rocket attacks on the Khor Mor gas field stalled a major expansion. What it means for power, business and bills in Kurdistan.",
+    "date": "April 23, 2022",
+    "date_iso": "2022-04-23",
+    "author": "Hero Ahmad",
+    "image": "https://images.pexels.com/photos/40090199/pexels-photo-40090199.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "danagas.com",
+      "dfc.gov",
+      "reuters.com",
+      "crescentpetroleum.com",
+      "iea.org"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
