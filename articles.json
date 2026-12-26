@@ -899,5 +899,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Give Erbil's Citadel One Hour and the Bazaar Your Afternoon",
+    "slug": "erbil-citadel-bazaar-walking-order",
+    "meta_description": "Visiting Erbil Citadel and the old bazaar? Go up early, come down hungry. What to see, when to go and how to buy without stress.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "Rebin Salar",
+    "image": "https://images.pexels.com/photos/6279483/pexels-photo-6279483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "whc.unesco.org",
+      "en.wikipedia.org"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
