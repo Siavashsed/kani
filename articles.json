@@ -916,5 +916,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Kurdistan's Startups Are Building the Plumbing First, and They're Right",
+    "slug": "kurdistan-startups-who-builds-what",
+    "meta_description": "Who is building what among Kurdistan startups: wallets, delivery apps and training hubs in Erbil and Slemani, and where the gaps are.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "The Kani desk",
+    "image": "https://images.pexels.com/photos/7706499/pexels-photo-7706499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fib.iq",
+      "worldbank.org",
+      "gov.krd",
+      "lezzoo.com",
+      "fiveonelabs.org",
+      "re-coded.com"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
