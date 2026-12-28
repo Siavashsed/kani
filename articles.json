@@ -937,5 +937,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Before You Call Erbil Expensive, Price the Electricity",
+    "slug": "erbil-cost-of-living-vs-iraq",
+    "meta_description": "Cost of living in Erbil vs Baghdad, Sulaymaniyah, Duhok and Basra: where rent, power and transport change your monthly budget.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Rebin Salar",
+    "image": "https://images.pexels.com/photos/19531625/pexels-photo-19531625.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "cosit.gov.iq",
+      "gov.krd",
+      "cbi.iq"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
