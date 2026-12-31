@@ -993,5 +993,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Skip the Kebab at First: Kurdish Dishes Visitors Should Try",
+    "slug": "kurdish-dishes-to-order-first",
+    "meta_description": "The traditional Kurdish dishes to try in Erbil and Slemani, from yaprakh to kelane, with tips on when and where to order them.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Rebin Salar",
+    "image": "",
+    "outbound_links": [
+      "ich.unesco.org",
+      "whc.unesco.org",
+      "who.int"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Erbil's New Cabinet Promises Reform. Judge It on Paperwork.",
+    "slug": "krg-2019-cabinet-business-reform",
+    "meta_description": "July 2019: Masrour Barzani's new KRG cabinet promises reform. What it means for Kurdistan business, and the test worth watching.",
+    "date": "June 18, 2019",
+    "date_iso": "2019-06-18",
+    "author": "Karwan Aziz",
+    "image": "https://images.pexels.com/photos/28759460/pexels-photo-28759460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "gov.krd",
+      "iraq-businessnews.com",
+      "archive.doingbusiness.org",
+      "rudaw.net"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
