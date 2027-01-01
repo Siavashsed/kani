@@ -1031,5 +1031,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Don't Spend Your Dohuk Weekend in Dohuk. Drive to Amedi.",
+    "slug": "dohuk-mountain-road-weekend-guide",
+    "meta_description": "A Dohuk weekend guide to the mountain road: Amedi, Sulav and Lalish, with drive times, timing tips and the safety checks to make first.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Lana Mahmud",
+    "image": "https://images.pexels.com/photos/40910744/pexels-photo-40910744.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "britannica.com",
+      "isac.uchicago.edu",
+      "reuters.com",
+      "maginternational.org",
+      "gov.uk"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
